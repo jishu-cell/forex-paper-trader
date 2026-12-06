@@ -5,8 +5,8 @@
   "duration_days": 14,
   "day_number": 1,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-06 23:21 IST",
-  "last_updated_ts": 1796579491,
+  "last_updated_ist": "2026-12-06 23:23 IST",
+  "last_updated_ts": 1796579616,
   "starting_capital": 400000.0,
   "equity": 400000.0,
   "cash_inr": 400000.0,
@@ -217,6 +217,10 @@
     {
       "time_ist": "2026-12-06 23:21 IST",
       "equity": 400000.0
+    },
+    {
+      "time_ist": "2026-12-06 23:23 IST",
+      "equity": 400000.0
     }
   ],
   "decision_logs": [
@@ -225,7 +229,7 @@
       "message": "Initialized 2-Week India Forex Paper Portfolio (4 x ₹1,00,000 = ₹4,00,000) from 2026-12-06 to 2026-12-19."
     },
     {
-      "time_ist": "2026-12-06 23:21 IST",
+      "time_ist": "2026-12-06 23:23 IST",
       "message": "NSE Currency Market CLOSED (Mon-Fri 09:00-17:00 IST) — holding overnight Swing/Options safely."
     }
   ]
