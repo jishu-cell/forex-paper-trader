@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 01:14 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 104.945 (+0.21%) | Brent -3.33% | IndiaVIX 15.06`
+- **Updated:** `2026-12-07 01:20 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 104.945 (+0.21%) | Brent -3.33% | IndiaVIX 15.06`
 - **Combined Portfolio:** `₹4,00,000.00` → **`₹400,000.00`** (🟢 **Net P&L:** `₹0.00` / `+0.00%` | **Fees Paid:** `₹0.00`)
 
 ## Live Green/Red P&L Ticker
@@ -35,5 +35,5 @@
 | *None yet* | - | - | - | - | - | Waiting for exits |
 
 ## Risk Manager & Decision Log
-- **[2026-12-07 01:14 IST]** NSE Currency Market CLOSED (Mon-Fri 09:00-17:00 IST) — holding overnight Swing/Options safely.
+- **[2026-12-07 01:20 IST]** NSE Currency Market CLOSED (Mon-Fri 09:00-17:00 IST) — holding overnight Swing/Options safely.
 - **[2026-12-06 20:26 IST]** Initialized 2-Week India Forex Paper Portfolio (4 x ₹1,00,000 = ₹4,00,000) from 2026-12-06 to 2026-12-19.
