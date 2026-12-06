@@ -5,8 +5,8 @@
   "duration_days": 14,
   "day_number": 2,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-07 05:23 IST",
-  "last_updated_ts": 1796601221,
+  "last_updated_ist": "2026-12-07 05:28 IST",
+  "last_updated_ts": 1796601526,
   "starting_capital": 400000.0,
   "equity": 400000.0,
   "cash_inr": 400000.0,
@@ -18,7 +18,7 @@
   "max_drawdown_pct": 0.0,
   "wins": 0,
   "losses": 0,
-  "macro_regime": "SHOCK | DXY 104.97 (+0.24%) | Brent -3.59% | IndiaVIX 15.06",
+  "macro_regime": "SHOCK | DXY 104.983 (+0.25%) | Brent -3.39% | IndiaVIX 15.06",
   "shock_mode": true,
   "india_vix": 15.06,
   "accounts": {
@@ -553,6 +553,10 @@
     {
       "time_ist": "2026-12-07 05:23 IST",
       "equity": 400000.0
+    },
+    {
+      "time_ist": "2026-12-07 05:28 IST",
+      "equity": 400000.0
     }
   ],
   "decision_logs": [
@@ -561,7 +565,7 @@
       "message": "Initialized 2-Week India Forex Paper Portfolio (4 x ₹1,00,000 = ₹4,00,000) from 2026-12-06 to 2026-12-19."
     },
     {
-      "time_ist": "2026-12-07 05:23 IST",
+      "time_ist": "2026-12-07 05:28 IST",
       "message": "NSE Currency Market CLOSED (Mon-Fri 09:00-17:00 IST) — holding overnight Swing/Options safely."
     }
   ]
