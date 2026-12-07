@@ -5,22 +5,22 @@
   "duration_days": 14,
   "day_number": 2,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-07 09:28 IST",
-  "last_updated_ts": 1796615900,
+  "last_updated_ist": "2026-12-07 09:31 IST",
+  "last_updated_ts": 1796616087,
   "starting_capital": 400000.0,
-  "equity": 400480.5,
+  "equity": 400498.0,
   "cash_inr": 367479.93,
   "margin_used_inr": 32358.07,
   "realized_pnl_inr": 0.0,
-  "unrealized_pnl_inr": 642.5,
+  "unrealized_pnl_inr": 660.0,
   "total_fees_inr": 162.0,
   "peak_equity": 401015.5,
-  "max_drawdown_pct": 0.13,
+  "max_drawdown_pct": 0.16,
   "wins": 0,
   "losses": 0,
-  "macro_regime": "NORMAL | DXY 105.016 (+0.28%) | Brent -1.97% | IndiaVIX 15.23",
+  "macro_regime": "NORMAL | DXY 105.015 (+0.28%) | Brent -1.95% | IndiaVIX 15.13",
   "shock_mode": false,
-  "india_vix": 15.235,
+  "india_vix": 15.127,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -50,14 +50,14 @@
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 100543.5,
+      "equity": 100561.0,
       "cash_inr": 68537.93,
       "margin_used_inr": 31388.07,
       "realized_pnl_inr": 0.0,
-      "unrealized_pnl_inr": 617.5,
+      "unrealized_pnl_inr": 635.0,
       "total_fees_inr": 74.0,
       "peak_equity": 101068.5,
-      "max_drawdown_pct": 0.52,
+      "max_drawdown_pct": 0.62,
       "wins": 0,
       "losses": 0
     },
@@ -87,7 +87,7 @@
       "entry_price": -0.225,
       "entry_spot": 92.98,
       "live_price": -0.2125,
-      "live_spot": 92.9,
+      "live_spot": 92.8975,
       "initial_sl": -0.4038,
       "sl_price": -0.4038,
       "t1_price": -0.1238,
@@ -138,7 +138,7 @@
       "entry_price": -0.29,
       "entry_spot": 100.6325,
       "live_price": -0.29,
-      "live_spot": 100.5275,
+      "live_spot": 100.5425,
       "initial_sl": -0.4265,
       "sl_price": -0.4265,
       "t1_price": -0.1595,
@@ -213,15 +213,15 @@
       "remaining_lots": 7,
       "entry_price": 92.9325,
       "entry_spot": 92.9325,
-      "live_price": 92.9,
-      "live_spot": 92.9,
+      "live_price": 92.8975,
+      "live_spot": 92.8975,
       "initial_sl": 93.0175,
       "sl_price": 93.0175,
       "t1_price": 92.805,
       "t2_price": 92.695,
       "atr_trail_dist": 0.0623,
       "margin_locked_inr": 18214.77,
-      "unrealized_pnl_inr": 227.5,
+      "unrealized_pnl_inr": 245.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "opened_at_ist": "2026-12-07 09:03 IST",
@@ -990,6 +990,18 @@
     {
       "time_ist": "2026-12-07 09:28 IST",
       "equity": 400598.0
+    },
+    {
+      "time_ist": "2026-12-07 09:29 IST",
+      "equity": 400480.5
+    },
+    {
+      "time_ist": "2026-12-07 09:30 IST",
+      "equity": 400365.5
+    },
+    {
+      "time_ist": "2026-12-07 09:31 IST",
+      "equity": 400440.5
     }
   ],
   "decision_logs": [
