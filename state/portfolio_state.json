@@ -5,20 +5,20 @@
   "duration_days": 14,
   "day_number": 2,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-07 09:00 IST",
-  "last_updated_ts": 1796614225,
+  "last_updated_ist": "2026-12-07 09:03 IST",
+  "last_updated_ts": 1796614407,
   "starting_capital": 400000.0,
-  "equity": 399876.0,
-  "cash_inr": 385732.7,
-  "margin_used_inr": 14143.3,
+  "equity": 399948.0,
+  "cash_inr": 367479.93,
+  "margin_used_inr": 32358.07,
   "realized_pnl_inr": 0.0,
-  "unrealized_pnl_inr": 0.0,
-  "total_fees_inr": 124.0,
+  "unrealized_pnl_inr": 110.0,
+  "total_fees_inr": 162.0,
   "peak_equity": 400000.0,
   "max_drawdown_pct": 0.03,
   "wins": 0,
   "losses": 0,
-  "macro_regime": "SHOCK | DXY 105.021 (+0.29%) | Brent -2.04% | IndiaVIX 15.06",
+  "macro_regime": "SHOCK | DXY 105.008 (+0.28%) | Brent -2.03% | IndiaVIX 15.06",
   "shock_mode": true,
   "india_vix": 15.06,
   "accounts": {
@@ -50,24 +50,24 @@
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 99964.0,
-      "cash_inr": 86790.7,
-      "margin_used_inr": 13173.3,
+      "equity": 100016.0,
+      "cash_inr": 68537.93,
+      "margin_used_inr": 31388.07,
       "realized_pnl_inr": 0.0,
-      "unrealized_pnl_inr": 0.0,
-      "total_fees_inr": 36.0,
-      "peak_equity": 100000.0,
+      "unrealized_pnl_inr": 90.0,
+      "total_fees_inr": 74.0,
+      "peak_equity": 100054.0,
       "max_drawdown_pct": 0.04,
       "wins": 0,
       "losses": 0
     },
     "OPTIONS": {
       "starting_capital": 100000.0,
-      "equity": 99912.0,
+      "equity": 99932.0,
       "cash_inr": 98942.0,
       "margin_used_inr": 970.0,
       "realized_pnl_inr": 0.0,
-      "unrealized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 20.0,
       "total_fees_inr": 88.0,
       "peak_equity": 100000.0,
       "max_drawdown_pct": 0.09,
@@ -86,14 +86,14 @@
       "remaining_lots": 2,
       "entry_price": -0.225,
       "entry_spot": 92.98,
-      "live_price": -0.225,
-      "live_spot": 92.98,
+      "live_price": -0.2175,
+      "live_spot": 92.9325,
       "initial_sl": -0.4038,
       "sl_price": -0.4038,
       "t1_price": -0.1238,
       "t2_price": -0.045,
       "margin_locked_inr": 550.0,
-      "unrealized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 15.0,
       "legs": [
         {
           "side": "SELL",
@@ -137,14 +137,14 @@
       "remaining_lots": 2,
       "entry_price": -0.29,
       "entry_spot": 100.6325,
-      "live_price": -0.29,
-      "live_spot": 100.6325,
+      "live_price": -0.2875,
+      "live_spot": 100.56,
       "initial_sl": -0.4265,
       "sl_price": -0.4265,
       "t1_price": -0.1595,
       "t2_price": -0.058,
       "margin_locked_inr": 420.0,
-      "unrealized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 5.0,
       "legs": [
         {
           "side": "SELL",
@@ -188,20 +188,45 @@
       "remaining_lots": 6,
       "entry_price": 57.7775,
       "entry_spot": 57.7775,
-      "live_price": 57.7775,
-      "live_spot": 57.7775,
+      "live_price": 57.7625,
+      "live_spot": 57.7625,
       "initial_sl": 57.8775,
       "sl_price": 57.8775,
       "t1_price": 57.6275,
       "t2_price": 57.4975,
       "atr_trail_dist": 0.072,
       "margin_locked_inr": 13173.3,
-      "unrealized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 90.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "opened_at_ist": "2026-12-07 09:00 IST",
       "opened_date_ist": "2026-12-07",
       "reason": "1H+1D Trend Short (4/4 aligned)"
+    },
+    {
+      "id": "FX-SWI-004",
+      "account": "SWING_1H_1D",
+      "pair": "USDINR",
+      "instrument": "USDINR FUT",
+      "side": "SHORT",
+      "lots": 7,
+      "remaining_lots": 7,
+      "entry_price": 92.9325,
+      "entry_spot": 92.9325,
+      "live_price": 92.9325,
+      "live_spot": 92.9325,
+      "initial_sl": 93.0175,
+      "sl_price": 93.0175,
+      "t1_price": 92.805,
+      "t2_price": 92.695,
+      "atr_trail_dist": 0.0623,
+      "margin_locked_inr": 18214.77,
+      "unrealized_pnl_inr": 0.0,
+      "t1_hit": false,
+      "breakeven_armed": false,
+      "opened_at_ist": "2026-12-07 09:03 IST",
+      "opened_date_ist": "2026-12-07",
+      "reason": "1H+1D Trend Short (3/4 aligned)"
     }
   ],
   "closed_trades": [],
@@ -853,6 +878,18 @@
     {
       "time_ist": "2026-12-07 09:00 IST",
       "equity": 399876.0
+    },
+    {
+      "time_ist": "2026-12-07 09:01 IST",
+      "equity": 399886.0
+    },
+    {
+      "time_ist": "2026-12-07 09:02 IST",
+      "equity": 399901.0
+    },
+    {
+      "time_ist": "2026-12-07 09:03 IST",
+      "equity": 399901.0
     }
   ],
   "decision_logs": [
@@ -875,6 +912,10 @@
     {
       "time_ist": "2026-12-07 09:00 IST",
       "message": "[SWING_1H_1D] OPENED JPYINR SHORT x6 @ 57.7775 | SL 57.8775 | T1 57.6275 | T2 57.4975 (1H+1D Trend Short (4/4 aligned))"
+    },
+    {
+      "time_ist": "2026-12-07 09:03 IST",
+      "message": "[SWING_1H_1D] OPENED USDINR SHORT x7 @ 92.9325 | SL 93.0175 | T1 92.8050 | T2 92.6950 (1H+1D Trend Short (3/4 aligned))"
     }
   ]
 }
