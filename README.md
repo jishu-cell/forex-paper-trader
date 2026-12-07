@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 09:15 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `NORMAL | DXY 104.995 (+0.26%) | Brent -1.92% | IndiaVIX 15.06`
-- **Combined Portfolio:** `₹4,00,000.00` → **`₹400,628.00`** (🟢 **Net P&L:** `+₹628.00` / `+0.16%` | **Fees Paid:** `₹162.00`)
+- **Updated:** `2026-12-07 09:18 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `NORMAL | DXY 104.993 (+0.26%) | Brent -1.91% | IndiaVIX 15.54`
+- **Combined Portfolio:** `₹4,00,000.00` → **`₹400,913.00`** (🟢 **Net P&L:** `+₹913.00` / `+0.23%` | **Fees Paid:** `₹162.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ TOTAL   | ₹400,628.00 | Net P&L: +₹628.00 (+0.16%) | Cash: ₹367,479.93 | Margin: ₹32,358.07
++ TOTAL   | ₹400,913.00 | Net P&L: +₹913.00 (+0.23%) | Cash: ₹367,479.93 | Margin: ₹32,358.07
 ```
 
 ## 4 Strategy Accounts (₹1,00,000 Each)
@@ -21,16 +21,16 @@
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | **INTRADAY_ORB** | ₹1,00,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
 | **SCALP_15M** | ₹1,00,000.00 | ₹100,000.00 | 🟢 **₹0.00** (+0.00%) | ₹100,000.00 | ₹0.00 | 0W / 0L | 0.00% |
-| **SWING_1H_1D** | ₹1,00,000.00 | ₹100,681.00 | 🟢 **+₹681.00** (+0.68%) | ₹68,537.93 | ₹31,388.07 | 0W / 0L | 0.47% |
-| **OPTIONS** | ₹1,00,000.00 | ₹99,947.00 | 🔴 **-₹53.00** (-0.05%) | ₹98,942.00 | ₹970.00 | 0W / 0L | 0.09% |
+| **SWING_1H_1D** | ₹1,00,000.00 | ₹100,981.00 | 🟢 **+₹981.00** (+0.98%) | ₹68,537.93 | ₹31,388.07 | 0W / 0L | 0.47% |
+| **OPTIONS** | ₹1,00,000.00 | ₹99,932.00 | 🔴 **-₹68.00** (-0.07%) | ₹98,942.00 | ₹970.00 | 0W / 0L | 0.09% |
 
 ## Active Open Positions (4)
 | Account | Pair & Side | Lots & Margin | Entry | Live | SL / T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
-| **OPTIONS** | USDINR IRON_CONDOR IRON_CONDOR | x2 (₹550.00) | -0.2250 | -0.2100 | SL `-0.4038` / T1 `-0.1238` / T2 `-0.0450` | 🟢 **+₹30.00** |
-| **OPTIONS** | EURINR IRON_CONDOR IRON_CONDOR | x2 (₹420.00) | -0.2900 | -0.2875 | SL `-0.4265` / T1 `-0.1595` / T2 `-0.0580` | 🟢 **+₹5.00** |
-| **SWING_1H_1D** | JPYINR FUT SHORT | x6 (₹13,173.30) | 57.7775 | 57.7100 | SL `57.8775` / T1 `57.6275` / T2 `57.4975` | 🟢 **+₹405.00** |
-| **SWING_1H_1D** | USDINR FUT SHORT | x7 (₹18,214.77) | 92.9325 | 92.8825 | SL `93.0175` / T1 `92.8050` / T2 `92.6950` | 🟢 **+₹350.00** |
+| **OPTIONS** | USDINR IRON_CONDOR IRON_CONDOR | x2 (₹550.00) | -0.2250 | -0.2125 | SL `-0.4038` / T1 `-0.1238` / T2 `-0.0450` | 🟢 **+₹25.00** |
+| **OPTIONS** | EURINR IRON_CONDOR IRON_CONDOR | x2 (₹420.00) | -0.2900 | -0.2925 | SL `-0.4265` / T1 `-0.1595` / T2 `-0.0580` | 🔴 **-₹5.00** |
+| **SWING_1H_1D** | JPYINR FUT SHORT | x6 (₹13,173.30) | 57.7775 | 57.6775 | SL `57.7775` / T1 `57.6275` / T2 `57.4975` | 🟢 **+₹600.00** |
+| **SWING_1H_1D** | USDINR FUT SHORT | x7 (₹18,214.77) | 92.9325 | 92.8675 | SL `93.0175` / T1 `92.8050` / T2 `92.6950` | 🟢 **+₹455.00** |
 
 ## Recent Closed Trades (0)
 | Account | Pair & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
@@ -38,6 +38,7 @@
 | *None yet* | - | - | - | - | - | Waiting for exits |
 
 ## Risk Manager & Decision Log
+- **[2026-12-07 09:18 IST]** [SWING_1H_1D] JPYINR SHORT armed Breakeven SL @ 57.7775
 - **[2026-12-07 09:03 IST]** [SWING_1H_1D] OPENED USDINR SHORT x7 @ 92.9325 | SL 93.0175 | T1 92.8050 | T2 92.6950 (1H+1D Trend Short (3/4 aligned))
 - **[2026-12-07 09:00 IST]** [SWING_1H_1D] OPENED JPYINR SHORT x6 @ 57.7775 | SL 57.8775 | T1 57.6275 | T2 57.4975 (1H+1D Trend Short (4/4 aligned))
 - **[2026-12-07 09:00 IST]** [OPTIONS] OPENED EURINR IRON_CONDOR x2 @ -0.2900 (SELL 100.25PE / BUY 99.75PE / SELL 100.75CE / BUY 101.25CE)
