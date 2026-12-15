@@ -8,35 +8,35 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-15 16:11 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 105.963 (+0.28%) | Brent -8.78% | IndiaVIX 14.24`
-- **Combined Portfolio:** `₹4,00,000.00` → **`₹394,263.50`** (🔴 **Net P&L:** `-₹5,736.50` / `-1.43%` | **Fees Paid:** `₹7,774.00`)
+- **Updated:** `2026-12-15 17:58 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.091 (+0.40%) | Brent -8.34% | IndiaVIX 14.24`
+- **Combined Portfolio:** `₹4,00,000.00` → **`₹395,156.00`** (🔴 **Net P&L:** `-₹4,844.00` / `-1.21%` | **Fees Paid:** `₹7,844.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹394,263.50 | Net P&L: -₹5,736.50 (-1.43%) | Cash: ₹338,868.35 | Margin: ₹53,785.15
+- TOTAL   | ₹395,156.00 | Net P&L: -₹4,844.00 (-1.21%) | Cash: ₹371,619.72 | Margin: ₹22,013.78
 ```
 
 ## 4 Strategy Accounts (₹1,00,000 Each)
 | Account / Type | Capital | Equity | Net P&L | Free Cash | Margin Locked | W / L | Max DD |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | **INTRADAY_ORB** | ₹1,00,000.00 | ₹94,340.00 | 🔴 **-₹5,660.00** (-5.66%) | ₹94,340.00 | ₹0.00 | 12W / 20L | 6.52% |
-| **SCALP_15M** | ₹1,00,000.00 | ₹98,266.00 | 🔴 **-₹1,734.00** (-1.73%) | ₹66,044.63 | ₹31,771.37 | 24W / 27L | 6.16% |
-| **SWING_1H_1D** | ₹1,00,000.00 | ₹101,626.00 | 🟢 **+₹1,626.00** (+1.63%) | ₹79,474.72 | ₹21,126.28 | 20W / 17L | 4.90% |
-| **OPTIONS** | ₹1,00,000.00 | ₹100,031.50 | 🟢 **+₹31.50** (+0.03%) | ₹99,009.00 | ₹887.50 | 3W / 1L | 0.61% |
+| **SCALP_15M** | ₹1,00,000.00 | ₹98,796.00 | 🔴 **-₹1,204.00** (-1.20%) | ₹98,796.00 | ₹0.00 | 26W / 27L | 6.16% |
+| **SWING_1H_1D** | ₹1,00,000.00 | ₹101,876.00 | 🟢 **+₹1,876.00** (+1.88%) | ₹79,474.72 | ₹21,126.28 | 20W / 17L | 4.90% |
+| **OPTIONS** | ₹1,00,000.00 | ₹100,144.00 | 🟢 **+₹144.00** (+0.14%) | ₹99,009.00 | ₹887.50 | 3W / 1L | 0.61% |
 
-## Active Open Positions (6)
+## Active Open Positions (4)
 | Account | Pair & Side | Lots & Margin | Entry | Live | SL / T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
-| **OPTIONS** | USDINR BEAR_PUT_SPREAD DEBIT_SPREAD | x1 (₹302.50) | 0.3025 | 0.4875 | SL `0.1675` / T1 `0.4375` / T2 `0.5900` | 🟢 **+₹185.00** |
-| **OPTIONS** | EURINR BEAR_PUT_SPREAD DEBIT_SPREAD | x2 (₹585.00) | 0.2925 | 0.2675 | SL `0.1600` / T1 `0.4250` / T2 `0.5700` | 🔴 **-₹50.00** |
-| **SWING_1H_1D** | JPYINR FUT SHORT | x5 (₹10,801.00) | 56.8475 | 56.8025 | SL `56.9500` / T1 `56.6925` / T2 `56.5600` | 🟢 **+₹225.00** |
+| **OPTIONS** | USDINR BEAR_PUT_SPREAD DEBIT_SPREAD | x1 (₹302.50) | 0.3025 | 0.4900 | SL `0.1675` / T1 `0.4375` / T2 `0.5900` | 🟢 **+₹187.50** |
+| **OPTIONS** | EURINR BEAR_PUT_SPREAD DEBIT_SPREAD | x2 (₹585.00) | 0.2925 | 0.3225 | SL `0.1600` / T1 `0.4250` / T2 `0.5700` | 🟢 **+₹60.00** |
+| **SWING_1H_1D** | JPYINR FUT SHORT | x5 (₹10,801.00) | 56.8475 | 56.7525 | SL `56.8475` / T1 `56.6925` / T2 `56.5600` | 🟢 **+₹475.00** |
 | **SWING_1H_1D** | USDINR FUT SHORT | x4 (₹10,325.28) | 92.1900 | 91.9900 | SL `92.1900` / T1 `91.9700` / T2 `91.7775` | 🟢 **+₹800.00** |
-| **SCALP_15M** | USDINR FUT SHORT | x6 (₹15,466.92) | 92.0650 | 91.9900 | SL `92.0650` / T1 `91.9225` / T2 `91.8550` | 🟢 **+₹450.00** |
-| **SCALP_15M** | EURINR FUT SHORT | x5 (₹16,304.45) | 98.8150 | 98.8150 | SL `98.9250` / T1 `98.6500` / T2 `98.5725` | 🟢 **₹0.00** |
 
 ## Recent Closed Trades (120)
 | Account | Pair & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
 | :--- | :--- | ---: | :--- | ---: | ---: | :--- |
+| **SCALP_15M** | EURINR FUT SHORT x5 | 98.8150 → 98.6950 | EOD_SQUARE_OFF_1650 | ₹34.00 | 🟢 **+₹566.00** | 2026-12-15 17:58 IST |
+| **SCALP_15M** | USDINR FUT SHORT x6 | 92.0650 → 91.9900 | EOD_SQUARE_OFF_1650 | ₹36.00 | 🟢 **+₹414.00** | 2026-12-15 17:58 IST |
 | **SCALP_15M** | GBPINR FUT SHORT x3 | 118.2400 → 118.2400 | BREAKEVEN_STOP | ₹30.00 | 🔴 **-₹30.00** | 2026-12-15 15:15 IST |
 | **SCALP_15M** | EURINR FUT SHORT x5 | 98.8825 → 98.8825 | BREAKEVEN_STOP | ₹34.00 | 🔴 **-₹34.00** | 2026-12-15 13:45 IST |
 | **SWING_1H_1D** | USDINR FUT SHORT x3 | 92.1375 → 92.1375 | BREAKEVEN_STOP | ₹30.00 | 🔴 **-₹30.00** | 2026-12-15 10:30 IST |
@@ -50,10 +50,12 @@
 | **SCALP_15M** | USDINR FUT SHORT x5 | 92.1375 → 92.1700 | EOD_SQUARE_OFF_1650 | ₹34.00 | 🔴 **-₹196.50** | 2026-12-14 17:24 IST |
 | **INTRADAY_ORB** | USDINR FUT SHORT x5 | 92.1375 → 92.1700 | EOD_SQUARE_OFF_1650 | ₹34.00 | 🔴 **-₹196.50** | 2026-12-14 17:24 IST |
 | **INTRADAY_ORB** | JPYINR FUT SHORT x5 | 57.0075 → 56.9875 | TRAIL_STOP | ₹34.00 | 🟢 **+₹66.00** | 2026-12-14 13:45 IST |
-| **SCALP_15M** | EURINR FUT SHORT x2 | 99.4175 → 99.2725 | TRAIL_STOP | ₹28.00 | 🟢 **+₹262.00** | 2026-12-14 13:30 IST |
-| **SWING_1H_1D** | USDINR FUT SHORT x3 | 92.1650 → 92.1650 | BREAKEVEN_STOP | ₹30.00 | 🔴 **-₹30.00** | 2026-12-14 13:30 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-15 17:58 IST]** NSE Currency Market CLOSED (Mon-Fri 09:00-17:00 IST) — holding overnight Swing/Options safely.
+- **[2026-12-15 17:58 IST]** [SCALP_15M] CLOSED EURINR SHORT x5 (EOD_SQUARE_OFF_1650) | 98.8150 -> 98.6950 | Net: ₹+566.00
+- **[2026-12-15 17:58 IST]** [SCALP_15M] CLOSED USDINR SHORT x6 (EOD_SQUARE_OFF_1650) | 92.0650 -> 91.9900 | Net: ₹+414.00
+- **[2026-12-15 17:58 IST]** [SWING_1H_1D] JPYINR SHORT armed Breakeven SL @ 56.8475
 - **[2026-12-15 16:11 IST]** [SCALP_15M] OPENED EURINR SHORT x5 @ 98.8150 | SL 98.9250 | T1 98.6500 | T2 98.5725 (15m Momentum EMA20 Breakdown (RSI 43.4))
 - **[2026-12-15 16:11 IST]** OFFLINE CATCH-UP: Replayed 9 missed 15m bars cleanly.
 - **[2026-12-15 15:30 IST]** [SCALP_15M] USDINR SHORT armed Breakeven SL @ 92.0650
@@ -65,7 +67,3 @@
 - **[2026-12-15 13:45 IST]** [SCALP_15M] CLOSED EURINR SHORT x5 (BREAKEVEN_STOP) | 98.8825 -> 98.8825 | Net: ₹-34.00
 - **[2026-12-15 13:30 IST]** [SCALP_15M] EURINR SHORT armed Breakeven SL @ 98.8825
 - **[2026-12-15 13:30 IST]** [SWING_1H_1D] USDINR SHORT armed Breakeven SL @ 92.1900
-- **[2026-12-15 11:52 IST]** [SCALP_15M] OPENED EURINR SHORT x5 @ 98.8825 | SL 98.9900 | T1 98.7200 | T2 98.6450 (15m Momentum EMA20 Breakdown (RSI 44.3))
-- **[2026-12-15 11:52 IST]** [SWING_1H_1D] OPENED USDINR SHORT x4 @ 92.1900 | SL 92.3375 | T1 91.9700 | T2 91.7775 (1H+1D Trend Short (3/4 aligned))
-- **[2026-12-15 11:52 IST]** OFFLINE CATCH-UP: Replayed 10 missed 15m bars cleanly.
-- **[2026-12-15 10:30 IST]** [SWING_1H_1D] CLOSED USDINR SHORT x3 (BREAKEVEN_STOP) | 92.1375 -> 92.1375 | Net: ₹-30.00
