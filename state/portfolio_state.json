@@ -5,8 +5,8 @@
   "duration_days": 14,
   "day_number": 12,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-17 17:04 IST",
-  "last_updated_ts": 1797507289,
+  "last_updated_ist": "2026-12-17 17:44 IST",
+  "last_updated_ts": 1797509687,
   "starting_capital": 400000.0,
   "equity": 388014.0,
   "cash_inr": 387024.0,
@@ -18,7 +18,7 @@
   "max_drawdown_pct": 4.69,
   "wins": 82,
   "losses": 89,
-  "macro_regime": "SHOCK | DXY 106.277 (+0.34%) | Brent +2.11% | IndiaVIX 14.16",
+  "macro_regime": "SHOCK | DXY 106.308 (+0.37%) | Brent +2.12% | IndiaVIX 14.16",
   "shock_mode": true,
   "india_vix": 14.163,
   "accounts": {
@@ -126,7 +126,7 @@
       "entry_price": -0.24,
       "entry_spot": 98.5675,
       "live_price": -0.22,
-      "live_spot": 98.7625,
+      "live_spot": 98.7475,
       "initial_sl": -0.409,
       "sl_price": -0.409,
       "t1_price": -0.132,
@@ -2331,10 +2331,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-06 20:34 IST",
-      "equity": 400000.0
-    },
-    {
       "time_ist": "2026-12-06 20:39 IST",
       "equity": 400000.0
     },
@@ -3329,6 +3325,10 @@
     {
       "time_ist": "2026-12-17 17:04 IST",
       "equity": 388014.0
+    },
+    {
+      "time_ist": "2026-12-17 17:44 IST",
+      "equity": 388014.0
     }
   ],
   "decision_logs": [
@@ -3729,7 +3729,7 @@
       "message": "OFFLINE CATCH-UP: Replayed 4 missed 15m bars cleanly."
     },
     {
-      "time_ist": "2026-12-17 17:04 IST",
+      "time_ist": "2026-12-17 17:44 IST",
       "message": "NSE Currency Market CLOSED (Mon-Fri 09:00-17:00 IST) — holding overnight Swing/Options safely."
     }
   ]

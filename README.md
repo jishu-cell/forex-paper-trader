@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-17 17:04 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.277 (+0.34%) | Brent +2.11% | IndiaVIX 14.16`
+- **Updated:** `2026-12-17 17:44 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.308 (+0.37%) | Brent +2.12% | IndiaVIX 14.16`
 - **Combined Portfolio:** `₹4,00,000.00` → **`₹388,014.00`** (🔴 **Net P&L:** `-₹11,986.00` / `-3.00%` | **Fees Paid:** `₹10,686.00`)
 
 ## Live Green/Red P&L Ticker
@@ -50,7 +50,7 @@
 | **SCALP_15M** | GBPINR FUT SHORT x4 | 117.6625 → 117.7925 | STOP_LOSS | ₹32.00 | 🔴 **-₹552.00** | 2026-12-17 13:30 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-17 17:04 IST]** NSE Currency Market CLOSED (Mon-Fri 09:00-17:00 IST) — holding overnight Swing/Options safely.
+- **[2026-12-17 17:44 IST]** NSE Currency Market CLOSED (Mon-Fri 09:00-17:00 IST) — holding overnight Swing/Options safely.
 - **[2026-12-17 17:04 IST]** OFFLINE CATCH-UP: Replayed 4 missed 15m bars cleanly.
 - **[2026-12-17 16:15 IST]** [INTRADAY_ORB] CLOSED JPYINR LONG x15 (STOP_LOSS) | 56.9700 -> 56.9375 | Net: ₹-541.50
 - **[2026-12-17 16:15 IST]** [SCALP_15M] CLOSED EURINR LONG x10 (STOP_LOSS) | 98.7950 -> 98.7025 | Net: ₹-969.00
