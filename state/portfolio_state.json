@@ -5,22 +5,22 @@
   "duration_days": 14,
   "day_number": 13,
   "campaign_completed": false,
-  "last_updated_ist": "2026-12-18 09:12 IST",
-  "last_updated_ts": 1797565362,
+  "last_updated_ist": "2026-12-18 10:14 IST",
+  "last_updated_ts": 1797569051,
   "starting_capital": 400000.0,
-  "equity": 387907.5,
-  "cash_inr": 367938.88,
-  "margin_used_inr": 19843.62,
-  "realized_pnl_inr": -1467.5,
-  "unrealized_pnl_inr": 125.0,
-  "total_fees_inr": 10750.0,
+  "equity": 387406.0,
+  "cash_inr": 329649.91,
+  "margin_used_inr": 57498.59,
+  "realized_pnl_inr": -1957.5,
+  "unrealized_pnl_inr": 257.5,
+  "total_fees_inr": 10894.0,
   "peak_equity": 407111.0,
-  "max_drawdown_pct": 4.72,
+  "max_drawdown_pct": 4.84,
   "wins": 82,
-  "losses": 89,
-  "macro_regime": "SHOCK | DXY 105.961 (+0.04%) | Brent +3.27% | IndiaVIX 14.16",
+  "losses": 90,
+  "macro_regime": "SHOCK | DXY 105.974 (+0.05%) | Brent +3.11% | IndiaVIX 14.07",
   "shock_mode": true,
-  "india_vix": 14.163,
+  "india_vix": 14.075,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -37,37 +37,37 @@
     },
     "SCALP_15M": {
       "starting_capital": 100000.0,
-      "equity": 95814.0,
-      "cash_inr": 95814.0,
-      "margin_used_inr": 0,
+      "equity": 95734.0,
+      "cash_inr": 58081.83,
+      "margin_used_inr": 37652.17,
       "realized_pnl_inr": 410.0,
-      "unrealized_pnl_inr": 0,
-      "total_fees_inr": 4596.0,
+      "unrealized_pnl_inr": 0.0,
+      "total_fees_inr": 4676.0,
       "peak_equity": 104309.0,
-      "max_drawdown_pct": 8.14,
+      "max_drawdown_pct": 8.22,
       "wins": 35,
       "losses": 37
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 99505.5,
-      "cash_inr": 80484.38,
-      "margin_used_inr": 19021.12,
-      "realized_pnl_inr": 2117.5,
-      "unrealized_pnl_inr": 0.0,
-      "total_fees_inr": 2612.0,
+      "equity": 99091.5,
+      "cash_inr": 79927.58,
+      "margin_used_inr": 19023.92,
+      "realized_pnl_inr": 1627.5,
+      "unrealized_pnl_inr": 140.0,
+      "total_fees_inr": 2676.0,
       "peak_equity": 103059.0,
       "max_drawdown_pct": 4.9,
       "wins": 24,
-      "losses": 24
+      "losses": 25
     },
     "OPTIONS": {
       "starting_capital": 100000.0,
-      "equity": 99998.0,
+      "equity": 99990.5,
       "cash_inr": 99050.5,
       "margin_used_inr": 822.5,
       "realized_pnl_inr": 475.0,
-      "unrealized_pnl_inr": 125.0,
+      "unrealized_pnl_inr": 117.5,
       "total_fees_inr": 602.0,
       "peak_equity": 100240.0,
       "max_drawdown_pct": 0.61,
@@ -86,14 +86,14 @@
       "remaining_lots": 1,
       "entry_price": 0.3025,
       "entry_spot": 92.405,
-      "live_price": 0.3675,
-      "live_spot": 92.1825,
+      "live_price": 0.35,
+      "live_spot": 92.2075,
       "initial_sl": 0.1675,
       "sl_price": 0.1675,
       "t1_price": 0.4375,
       "t2_price": 0.59,
       "margin_locked_inr": 302.5,
-      "unrealized_pnl_inr": 65.0,
+      "unrealized_pnl_inr": 47.5,
       "legs": [
         {
           "side": "BUY",
@@ -125,14 +125,14 @@
       "remaining_lots": 2,
       "entry_price": -0.24,
       "entry_spot": 98.5675,
-      "live_price": -0.21,
-      "live_spot": 98.92,
+      "live_price": -0.205,
+      "live_spot": 98.9025,
       "initial_sl": -0.409,
       "sl_price": -0.409,
       "t1_price": -0.132,
       "t2_price": -0.048,
       "margin_locked_inr": 520.0,
-      "unrealized_pnl_inr": 60.0,
+      "unrealized_pnl_inr": 70.0,
       "legs": [
         {
           "side": "SELL",
@@ -167,31 +167,6 @@
       "reason": "SELL 98.50PE / BUY 98.00PE / SELL 99.25CE / BUY 99.75CE"
     },
     {
-      "id": "FX-SWI-123",
-      "account": "SWING_1H_1D",
-      "pair": "USDINR",
-      "instrument": "USDINR FUT",
-      "side": "SHORT",
-      "lots": 4,
-      "remaining_lots": 4,
-      "entry_price": 92.1825,
-      "entry_spot": 92.1825,
-      "live_price": 92.1825,
-      "live_spot": 92.1825,
-      "initial_sl": 92.305,
-      "sl_price": 92.305,
-      "t1_price": 92.0,
-      "t2_price": 91.84,
-      "atr_trail_dist": 0.0877,
-      "margin_locked_inr": 10324.44,
-      "unrealized_pnl_inr": 0.0,
-      "t1_hit": false,
-      "breakeven_armed": false,
-      "opened_at_ist": "2026-12-18 09:12 IST",
-      "opened_date_ist": "2026-12-18",
-      "reason": "1H+1D Trend Short (3/4 aligned)"
-    },
-    {
       "id": "FX-SWI-124",
       "account": "SWING_1H_1D",
       "pair": "JPYINR",
@@ -201,41 +176,98 @@
       "remaining_lots": 4,
       "entry_price": 57.215,
       "entry_spot": 57.215,
-      "live_price": 57.215,
-      "live_spot": 57.215,
+      "live_price": 57.25,
+      "live_spot": 57.25,
       "initial_sl": 57.075,
       "sl_price": 57.075,
       "t1_price": 57.425,
       "t2_price": 57.6075,
       "atr_trail_dist": 0.1019,
       "margin_locked_inr": 8696.68,
-      "unrealized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 140.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "opened_at_ist": "2026-12-18 09:12 IST",
       "opened_date_ist": "2026-12-18",
       "reason": "1H+1D Trend Long (3/4 aligned)"
-    }
-  ],
-  "closed_trades": [
+    },
     {
-      "id": "FX-INT-054",
-      "account": "INTRADAY_ORB",
+      "id": "FX-SCA-124",
+      "account": "SCALP_15M",
       "pair": "USDINR",
       "instrument": "USDINR FUT",
       "side": "SHORT",
-      "lots": 6,
-      "entry_price": 92.4775,
-      "exit_price": 92.5725,
-      "entry_spot": 92.4775,
-      "exit_spot": 92.5725,
-      "exit_reason": "STOP_LOSS",
-      "fees_inr": 36.0,
-      "gross_pnl_inr": -570.0,
-      "net_pnl_inr": -606.0,
-      "opened_at_ist": "2026-12-09 14:15 IST",
-      "closed_at_ist": "2026-12-09 14:30 IST"
+      "lots": 7,
+      "remaining_lots": 7,
+      "entry_price": 92.2075,
+      "entry_spot": 92.2075,
+      "live_price": 92.2075,
+      "live_spot": 92.2075,
+      "initial_sl": 92.2875,
+      "sl_price": 92.2875,
+      "t1_price": 92.0875,
+      "t2_price": 92.0325,
+      "atr_trail_dist": 0.0607,
+      "margin_locked_inr": 18072.67,
+      "unrealized_pnl_inr": 0.0,
+      "t1_hit": false,
+      "breakeven_armed": false,
+      "opened_at_ist": "2026-12-18 10:14 IST",
+      "opened_date_ist": "2026-12-18",
+      "reason": "15m Momentum EMA20 Breakdown (RSI 45.3)"
     },
+    {
+      "id": "FX-SWI-125",
+      "account": "SWING_1H_1D",
+      "pair": "USDINR",
+      "instrument": "USDINR FUT",
+      "side": "SHORT",
+      "lots": 4,
+      "remaining_lots": 4,
+      "entry_price": 92.2075,
+      "entry_spot": 92.2075,
+      "live_price": 92.2075,
+      "live_spot": 92.2075,
+      "initial_sl": 92.3375,
+      "sl_price": 92.3375,
+      "t1_price": 92.0125,
+      "t2_price": 91.8425,
+      "atr_trail_dist": 0.0936,
+      "margin_locked_inr": 10327.24,
+      "unrealized_pnl_inr": 0.0,
+      "t1_hit": false,
+      "breakeven_armed": false,
+      "opened_at_ist": "2026-12-18 10:14 IST",
+      "opened_date_ist": "2026-12-18",
+      "reason": "1H+1D Trend Short (3/4 aligned)"
+    },
+    {
+      "id": "FX-SCA-126",
+      "account": "SCALP_15M",
+      "pair": "JPYINR",
+      "instrument": "JPYINR FUT",
+      "side": "LONG",
+      "lots": 9,
+      "remaining_lots": 9,
+      "entry_price": 57.25,
+      "entry_spot": 57.25,
+      "live_price": 57.25,
+      "live_spot": 57.25,
+      "initial_sl": 57.1875,
+      "sl_price": 57.1875,
+      "t1_price": 57.345,
+      "t2_price": 57.3875,
+      "atr_trail_dist": 0.0473,
+      "margin_locked_inr": 19579.5,
+      "unrealized_pnl_inr": 0.0,
+      "t1_hit": false,
+      "breakeven_armed": false,
+      "opened_at_ist": "2026-12-18 10:14 IST",
+      "opened_date_ist": "2026-12-18",
+      "reason": "15m Momentum EMA20 Pullback (RSI 58.3)"
+    }
+  ],
+  "closed_trades": [
     {
       "id": "FX-INT-056",
       "account": "INTRADAY_ORB",
@@ -2377,13 +2409,27 @@
       "net_pnl_inr": -541.5,
       "opened_at_ist": "2026-12-17 16:10 IST",
       "closed_at_ist": "2026-12-17 16:15 IST"
+    },
+    {
+      "id": "FX-SWI-123",
+      "account": "SWING_1H_1D",
+      "pair": "USDINR",
+      "instrument": "USDINR FUT",
+      "side": "SHORT",
+      "lots": 4,
+      "entry_price": 92.1825,
+      "exit_price": 92.305,
+      "entry_spot": 92.1825,
+      "exit_spot": 92.305,
+      "exit_reason": "STOP_LOSS",
+      "fees_inr": 32.0,
+      "gross_pnl_inr": -490.0,
+      "net_pnl_inr": -522.0,
+      "opened_at_ist": "2026-12-18 09:12 IST",
+      "closed_at_ist": "2026-12-18 09:30 IST"
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-06 20:44 IST",
-      "equity": 400000.0
-    },
     {
       "time_ist": "2026-12-06 20:49 IST",
       "equity": 400000.0
@@ -3379,29 +3425,13 @@
     {
       "time_ist": "2026-12-18 09:12 IST",
       "equity": 387907.5
+    },
+    {
+      "time_ist": "2026-12-18 10:14 IST",
+      "equity": 387406.0
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-16 10:00 IST",
-      "message": "[SCALP_15M] CLOSED USDINR LONG x5 (TARGET_1_PARTIAL) | 92.0575 -> 92.1400 | Net: ₹+378.50"
-    },
-    {
-      "time_ist": "2026-12-16 10:00 IST",
-      "message": "[SCALP_15M] CLOSED EURINR SHORT x6 (STOP_LOSS) | 98.8800 -> 98.9650 | Net: ₹-546.00"
-    },
-    {
-      "time_ist": "2026-12-16 10:15 IST",
-      "message": "[SCALP_15M] CLOSED USDINR LONG x5 (TRAIL_STOP) | 92.0575 -> 92.0850 | Net: ₹+103.50"
-    },
-    {
-      "time_ist": "2026-12-16 10:51 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly."
-    },
-    {
-      "time_ist": "2026-12-16 10:51 IST",
-      "message": "[SWING_1H_1D] OPENED USDINR SHORT x5 @ 92.0300 | SL 92.1400 | T1 91.8650 | T2 91.7225 (1H+1D Trend Short (3/4 aligned))"
-    },
     {
       "time_ist": "2026-12-16 10:51 IST",
       "message": "[SCALP_15M] OPENED EURINR SHORT x6 @ 98.8400 | SL 98.9375 | T1 98.6950 | T2 98.6250 (15m Momentum EMA20 Breakdown (RSI 43.5))"
@@ -3781,6 +3811,26 @@
     {
       "time_ist": "2026-12-18 09:12 IST",
       "message": "[SWING_1H_1D] OPENED JPYINR LONG x4 @ 57.2150 | SL 57.0750 | T1 57.4250 | T2 57.6075 (1H+1D Trend Long (3/4 aligned))"
+    },
+    {
+      "time_ist": "2026-12-18 09:30 IST",
+      "message": "[SWING_1H_1D] CLOSED USDINR SHORT x4 (STOP_LOSS) | 92.1825 -> 92.3050 | Net: ₹-522.00"
+    },
+    {
+      "time_ist": "2026-12-18 10:14 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-18 10:14 IST",
+      "message": "[SCALP_15M] OPENED USDINR SHORT x7 @ 92.2075 | SL 92.2875 | T1 92.0875 | T2 92.0325 (15m Momentum EMA20 Breakdown (RSI 45.3))"
+    },
+    {
+      "time_ist": "2026-12-18 10:14 IST",
+      "message": "[SWING_1H_1D] OPENED USDINR SHORT x4 @ 92.2075 | SL 92.3375 | T1 92.0125 | T2 91.8425 (1H+1D Trend Short (3/4 aligned))"
+    },
+    {
+      "time_ist": "2026-12-18 10:14 IST",
+      "message": "[SCALP_15M] OPENED JPYINR LONG x9 @ 57.2500 | SL 57.1875 | T1 57.3450 | T2 57.3875 (15m Momentum EMA20 Pullback (RSI 58.3))"
     }
   ]
 }
