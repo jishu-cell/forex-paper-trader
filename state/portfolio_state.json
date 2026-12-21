@@ -5,22 +5,22 @@
   "duration_days": 14,
   "day_number": 14,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-21 11:27 IST",
-  "last_updated_ts": 1797832650,
+  "last_updated_ist": "2026-12-21 12:49 IST",
+  "last_updated_ts": 1797837599,
   "starting_capital": 400000.0,
-  "equity": 380941.0,
+  "equity": 381063.5,
   "cash_inr": 374366.36,
   "margin_used_inr": 6764.64,
   "realized_pnl_inr": -6715.0,
-  "unrealized_pnl_inr": -190.0,
+  "unrealized_pnl_inr": -67.5,
   "total_fees_inr": 12154.0,
   "peak_equity": 407111.0,
   "max_drawdown_pct": 6.43,
   "wins": 89,
   "losses": 106,
-  "macro_regime": "SHOCK | DXY 106.307 (-0.29%) | Brent +2.04% | IndiaVIX 13.86",
+  "macro_regime": "SHOCK | DXY 106.344 (-0.26%) | Brent +1.62% | IndiaVIX 13.78",
   "shock_mode": true,
-  "india_vix": 13.855,
+  "india_vix": 13.78,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -50,11 +50,11 @@
     },
     "SWING_1H_1D": {
       "starting_capital": 100000.0,
-      "equity": 96275.0,
+      "equity": 96405.0,
       "cash_inr": 90070.36,
       "margin_used_inr": 6504.64,
       "realized_pnl_inr": -385.0,
-      "unrealized_pnl_inr": -300.0,
+      "unrealized_pnl_inr": -170.0,
       "total_fees_inr": 3040.0,
       "peak_equity": 103059.0,
       "max_drawdown_pct": 6.58,
@@ -63,11 +63,11 @@
     },
     "OPTIONS": {
       "starting_capital": 100000.0,
-      "equity": 99851.5,
+      "equity": 99844.0,
       "cash_inr": 99481.5,
       "margin_used_inr": 260.0,
       "realized_pnl_inr": 427.5,
-      "unrealized_pnl_inr": 110.0,
+      "unrealized_pnl_inr": 102.5,
       "total_fees_inr": 686.0,
       "peak_equity": 100240.0,
       "max_drawdown_pct": 0.61,
@@ -86,14 +86,14 @@
       "remaining_lots": 1,
       "entry_price": -0.24,
       "entry_spot": 98.5675,
-      "live_price": -0.13,
-      "live_spot": 98.705,
+      "live_price": -0.1375,
+      "live_spot": 98.64,
       "initial_sl": -0.409,
       "sl_price": -0.24,
       "t1_price": -0.132,
       "t2_price": -0.048,
       "margin_locked_inr": 260.0,
-      "unrealized_pnl_inr": 110.0,
+      "unrealized_pnl_inr": 102.5,
       "legs": [
         {
           "side": "SELL",
@@ -137,15 +137,15 @@
       "remaining_lots": 2,
       "entry_price": 98.555,
       "entry_spot": 98.555,
-      "live_price": 98.705,
-      "live_spot": 98.705,
+      "live_price": 98.64,
+      "live_spot": 98.64,
       "initial_sl": 98.7975,
       "sl_price": 98.7975,
       "t1_price": 98.19,
       "t2_price": 97.875,
       "atr_trail_dist": 0.1747,
       "margin_locked_inr": 6504.64,
-      "unrealized_pnl_inr": -300.0,
+      "unrealized_pnl_inr": -170.0,
       "t1_hit": false,
       "breakeven_armed": false,
       "opened_at_ist": "2026-12-21 09:22 IST",
@@ -2317,10 +2317,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-06 21:46 IST",
-      "equity": 400000.0
-    },
-    {
       "time_ist": "2026-12-06 21:51 IST",
       "equity": 400000.0
     },
@@ -3315,17 +3311,13 @@
     {
       "time_ist": "2026-12-21 11:27 IST",
       "equity": 380941.0
+    },
+    {
+      "time_ist": "2026-12-21 12:49 IST",
+      "equity": 381063.5
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-17 11:53 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly."
-    },
-    {
-      "time_ist": "2026-12-17 11:53 IST",
-      "message": "[SCALP_15M] OPENED EURINR SHORT x5 @ 98.4125 | SL 98.5150 | T1 98.2575 | T2 98.1875 (15m Momentum EMA20 Breakdown (RSI 45.6))"
-    },
     {
       "time_ist": "2026-12-17 11:53 IST",
       "message": "[SCALP_15M] OPENED GBPINR SHORT x4 @ 117.6625 | SL 117.7925 | T1 117.4675 | T2 117.3775 (15m Momentum EMA20 Breakdown (RSI 47.4))"
@@ -3716,6 +3708,14 @@
     },
     {
       "time_ist": "2026-12-21 11:27 IST",
+      "message": "2-WEEK CAMPAIGN COMPLETED: No new entries opened."
+    },
+    {
+      "time_ist": "2026-12-21 12:49 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-21 12:49 IST",
       "message": "2-WEEK CAMPAIGN COMPLETED: No new entries opened."
     }
   ]
