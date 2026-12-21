@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 15:07 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.253 (-0.34%) | Brent +1.54% | IndiaVIX 13.63`
+- **Updated:** `2026-12-21 16:02 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.178 (-0.41%) | Brent +1.55% | IndiaVIX 13.62`
 - **Combined Portfolio:** `₹4,00,000.00` → **`₹380,745.50`** (🔴 **Net P&L:** `-₹19,254.50` / `-4.81%` | **Fees Paid:** `₹12,182.00`)
 
 ## Live Green/Red P&L Ticker
@@ -49,6 +49,8 @@
 | **SCALP_15M** | EURINR FUT LONG x4 | 99.2425 → 99.1225 | STOP_LOSS | ₹32.00 | 🔴 **-₹512.00** | 2026-12-18 12:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-21 16:02 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
+- **[2026-12-21 16:02 IST]** OFFLINE CATCH-UP: Replayed 4 missed 15m bars cleanly.
 - **[2026-12-21 15:07 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
 - **[2026-12-21 15:07 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
 - **[2026-12-21 14:30 IST]** [SWING_1H_1D] CLOSED EURINR SHORT x2 (STOP_LOSS) | 98.5550 -> 98.7975 | Net: ₹-513.00
@@ -62,5 +64,3 @@
 - **[2026-12-21 10:26 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
 - **[2026-12-21 10:26 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
 - **[2026-12-21 09:30 IST]** [SWING_1H_1D] CLOSED USDINR SHORT x5 (STOP_LOSS) | 92.2750 -> 92.3825 | Net: ₹-571.50
-- **[2026-12-21 09:30 IST]** [OPTIONS] CLOSED USDINR DEBIT_SPREAD x1 (STOP_LOSS) | 0.3025 -> 0.1450 | Net: ₹-199.50
-- **[2026-12-21 09:22 IST]** [SWING_1H_1D] OPENED EURINR SHORT x2 @ 98.5550 | SL 98.7975 | T1 98.1900 | T2 97.8750 (1H+1D Trend Short (4/4 aligned))

@@ -5,8 +5,8 @@
   "duration_days": 14,
   "day_number": 14,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-21 15:07 IST",
-  "last_updated_ts": 1797845835,
+  "last_updated_ist": "2026-12-21 16:02 IST",
+  "last_updated_ts": 1797849139,
   "starting_capital": 400000.0,
   "equity": 380745.5,
   "cash_inr": 380358.0,
@@ -18,9 +18,9 @@
   "max_drawdown_pct": 6.48,
   "wins": 89,
   "losses": 107,
-  "macro_regime": "SHOCK | DXY 106.253 (-0.34%) | Brent +1.54% | IndiaVIX 13.63",
+  "macro_regime": "SHOCK | DXY 106.178 (-0.41%) | Brent +1.55% | IndiaVIX 13.62",
   "shock_mode": true,
-  "india_vix": 13.6275,
+  "india_vix": 13.615,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -87,7 +87,7 @@
       "entry_price": -0.24,
       "entry_spot": 98.5675,
       "live_price": -0.1125,
-      "live_spot": 98.8175,
+      "live_spot": 98.895,
       "initial_sl": -0.409,
       "sl_price": -0.24,
       "t1_price": -0.132,
@@ -2292,10 +2292,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-06 22:02 IST",
-      "equity": 400000.0
-    },
-    {
       "time_ist": "2026-12-06 22:07 IST",
       "equity": 400000.0
     },
@@ -3290,17 +3286,13 @@
     {
       "time_ist": "2026-12-21 15:07 IST",
       "equity": 380745.5
+    },
+    {
+      "time_ist": "2026-12-21 16:02 IST",
+      "equity": 380745.5
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-17 14:00 IST",
-      "message": "[SWING_1H_1D] CLOSED EURINR SHORT x2 (STOP_LOSS) | 98.4900 -> 98.6950 | Net: ₹-438.00"
-    },
-    {
-      "time_ist": "2026-12-17 14:18 IST",
-      "message": "OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly."
-    },
     {
       "time_ist": "2026-12-17 14:18 IST",
       "message": "[SCALP_15M] OPENED USDINR LONG x14 @ 92.2375 | SL 92.1700 | T1 92.3375 | T2 92.3850 (15m Momentum EMA20 Pullback (RSI 57.6))"
@@ -3691,6 +3683,14 @@
     },
     {
       "time_ist": "2026-12-21 15:07 IST",
+      "message": "2-WEEK CAMPAIGN COMPLETED: No new entries opened."
+    },
+    {
+      "time_ist": "2026-12-21 16:02 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 4 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-21 16:02 IST",
       "message": "2-WEEK CAMPAIGN COMPLETED: No new entries opened."
     }
   ]
