@@ -5,20 +5,20 @@
   "duration_days": 14,
   "day_number": 14,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-21 16:57 IST",
-  "last_updated_ts": 1797852451,
+  "last_updated_ist": "2026-12-21 17:55 IST",
+  "last_updated_ts": 1797855917,
   "starting_capital": 400000.0,
-  "equity": 380748.0,
+  "equity": 380750.5,
   "cash_inr": 380358.0,
   "margin_used_inr": 260.0,
   "realized_pnl_inr": -7200.0,
-  "unrealized_pnl_inr": 130.0,
+  "unrealized_pnl_inr": 132.5,
   "total_fees_inr": 12182.0,
   "peak_equity": 407111.0,
   "max_drawdown_pct": 6.48,
   "wins": 89,
   "losses": 107,
-  "macro_regime": "SHOCK | DXY 106.129 (-0.46%) | Brent +1.97% | IndiaVIX 13.62",
+  "macro_regime": "SHOCK | DXY 106.127 (-0.46%) | Brent +2.19% | IndiaVIX 13.62",
   "shock_mode": true,
   "india_vix": 13.615,
   "accounts": {
@@ -63,11 +63,11 @@
     },
     "OPTIONS": {
       "starting_capital": 100000.0,
-      "equity": 99871.5,
+      "equity": 99874.0,
       "cash_inr": 99481.5,
       "margin_used_inr": 260.0,
       "realized_pnl_inr": 427.5,
-      "unrealized_pnl_inr": 130.0,
+      "unrealized_pnl_inr": 132.5,
       "total_fees_inr": 686.0,
       "peak_equity": 100240.0,
       "max_drawdown_pct": 0.61,
@@ -86,14 +86,14 @@
       "remaining_lots": 1,
       "entry_price": -0.24,
       "entry_spot": 98.5675,
-      "live_price": -0.11,
-      "live_spot": 98.9475,
+      "live_price": -0.1075,
+      "live_spot": 98.945,
       "initial_sl": -0.409,
       "sl_price": -0.24,
       "t1_price": -0.132,
       "t2_price": -0.048,
       "margin_locked_inr": 260.0,
-      "unrealized_pnl_inr": 130.0,
+      "unrealized_pnl_inr": 132.5,
       "legs": [
         {
           "side": "SELL",
@@ -2292,10 +2292,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-06 22:12 IST",
-      "equity": 400000.0
-    },
-    {
       "time_ist": "2026-12-06 22:17 IST",
       "equity": 400000.0
     },
@@ -3290,6 +3286,10 @@
     {
       "time_ist": "2026-12-21 16:57 IST",
       "equity": 380748.0
+    },
+    {
+      "time_ist": "2026-12-21 17:55 IST",
+      "equity": 380750.5
     }
   ],
   "decision_logs": [
@@ -3690,7 +3690,7 @@
       "message": "OFFLINE CATCH-UP: Replayed 4 missed 15m bars cleanly."
     },
     {
-      "time_ist": "2026-12-21 16:57 IST",
+      "time_ist": "2026-12-21 17:55 IST",
       "message": "2-WEEK CAMPAIGN COMPLETED: No new entries opened."
     }
   ]
