@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 12:49 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.344 (-0.26%) | Brent +1.62% | IndiaVIX 13.78`
-- **Combined Portfolio:** `₹4,00,000.00` → **`₹381,063.50`** (🔴 **Net P&L:** `-₹18,936.50` / `-4.73%` | **Fees Paid:** `₹12,154.00`)
+- **Updated:** `2026-12-21 14:05 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.35 (-0.25%) | Brent +1.59% | IndiaVIX 13.62`
+- **Combined Portfolio:** `₹4,00,000.00` → **`₹381,083.50`** (🔴 **Net P&L:** `-₹18,916.50` / `-4.73%` | **Fees Paid:** `₹12,154.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹381,063.50 | Net P&L: -₹18,936.50 (-4.73%) | Cash: ₹374,366.36 | Margin: ₹6,764.64
+- TOTAL   | ₹381,083.50 | Net P&L: -₹18,916.50 (-4.73%) | Cash: ₹374,366.36 | Margin: ₹6,764.64
 ```
 
 ## 4 Strategy Accounts (₹1,00,000 Each)
@@ -21,14 +21,14 @@
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | **INTRADAY_ORB** | ₹1,00,000.00 | ₹91,127.50 | 🔴 **-₹8,872.50** (-8.87%) | ₹91,127.50 | ₹0.00 | 20W / 30L | 9.22% |
 | **SCALP_15M** | ₹1,00,000.00 | ₹93,687.00 | 🔴 **-₹6,313.00** (-6.31%) | ₹93,687.00 | ₹0.00 | 37W / 43L | 10.18% |
-| **SWING_1H_1D** | ₹1,00,000.00 | ₹96,405.00 | 🔴 **-₹3,595.00** (-3.60%) | ₹90,070.36 | ₹6,504.64 | 26W / 30L | 6.58% |
-| **OPTIONS** | ₹1,00,000.00 | ₹99,844.00 | 🔴 **-₹156.00** (-0.16%) | ₹99,481.50 | ₹260.00 | 6W / 3L | 0.61% |
+| **SWING_1H_1D** | ₹1,00,000.00 | ₹96,420.00 | 🔴 **-₹3,580.00** (-3.58%) | ₹90,070.36 | ₹6,504.64 | 26W / 30L | 6.58% |
+| **OPTIONS** | ₹1,00,000.00 | ₹99,849.00 | 🔴 **-₹151.00** (-0.15%) | ₹99,481.50 | ₹260.00 | 6W / 3L | 0.61% |
 
 ## Active Open Positions (2)
 | Account | Pair & Side | Lots & Margin | Entry | Live | SL / T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
-| **OPTIONS** | EURINR IRON_CONDOR IRON_CONDOR | x1 (₹260.00) | -0.2400 | -0.1375 | SL `-0.2400` / T1 `-0.1320` / T2 `-0.0480` | 🟢 **+₹102.50** |
-| **SWING_1H_1D** | EURINR FUT SHORT | x2 (₹6,504.64) | 98.5550 | 98.6400 | SL `98.7975` / T1 `98.1900` / T2 `97.8750` | 🔴 **-₹170.00** |
+| **OPTIONS** | EURINR IRON_CONDOR IRON_CONDOR | x1 (₹260.00) | -0.2400 | -0.1325 | SL `-0.2400` / T1 `-0.1320` / T2 `-0.0480` | 🟢 **+₹107.50** |
+| **SWING_1H_1D** | EURINR FUT SHORT | x2 (₹6,504.64) | 98.5550 | 98.6325 | SL `98.7975` / T1 `98.1900` / T2 `97.8750` | 🔴 **-₹155.00** |
 
 ## Recent Closed Trades (120)
 | Account | Pair & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
@@ -50,6 +50,8 @@
 | **SCALP_15M** | USDINR FUT LONG x5 | 92.2800 → 92.2800 | BREAKEVEN_STOP | ₹34.00 | 🔴 **-₹34.00** | 2026-12-18 12:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-21 14:05 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
+- **[2026-12-21 14:05 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
 - **[2026-12-21 12:49 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
 - **[2026-12-21 12:49 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
 - **[2026-12-21 11:27 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
@@ -63,5 +65,3 @@
 - **[2026-12-21 09:22 IST]** [SWING_1H_1D] OPENED USDINR SHORT x5 @ 92.2750 | SL 92.3825 | T1 92.1150 | T2 91.9750 (1H+1D Trend Short (3/4 aligned))
 - **[2026-12-21 09:22 IST]** OFFLINE CATCH-UP: Replayed 29 missed 15m bars cleanly.
 - **[2026-12-21 09:00 IST]** [SWING_1H_1D] CLOSED USDINR LONG x3 (STOP_LOSS) | 92.4075 -> 92.2425 | Net: ₹-525.00
-- **[2026-12-18 19:30 IST]** [SWING_1H_1D] CLOSED EURINR LONG x2 (STOP_LOSS) | 99.0250 -> 98.7575 | Net: ₹-563.00
-- **[2026-12-18 17:47 IST]** NSE Currency Market CLOSED (Mon-Fri 09:00-17:00 IST) — holding overnight Swing/Options safely.
