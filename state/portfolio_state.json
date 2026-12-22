@@ -5,22 +5,22 @@
   "duration_days": 14,
   "day_number": 14,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-21 17:55 IST",
-  "last_updated_ts": 1797855917,
+  "last_updated_ist": "2026-12-22 09:16 IST",
+  "last_updated_ts": 1797911195,
   "starting_capital": 400000.0,
-  "equity": 380750.5,
+  "equity": 380780.5,
   "cash_inr": 380358.0,
   "margin_used_inr": 260.0,
   "realized_pnl_inr": -7200.0,
-  "unrealized_pnl_inr": 132.5,
+  "unrealized_pnl_inr": 162.5,
   "total_fees_inr": 12182.0,
   "peak_equity": 407111.0,
   "max_drawdown_pct": 6.48,
   "wins": 89,
   "losses": 107,
-  "macro_regime": "SHOCK | DXY 106.127 (-0.46%) | Brent +2.19% | IndiaVIX 13.62",
+  "macro_regime": "SHOCK | DXY 106.287 (-0.31%) | Brent +2.48% | IndiaVIX 13.51",
   "shock_mode": true,
-  "india_vix": 13.615,
+  "india_vix": 13.505,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -63,11 +63,11 @@
     },
     "OPTIONS": {
       "starting_capital": 100000.0,
-      "equity": 99874.0,
+      "equity": 99904.0,
       "cash_inr": 99481.5,
       "margin_used_inr": 260.0,
       "realized_pnl_inr": 427.5,
-      "unrealized_pnl_inr": 132.5,
+      "unrealized_pnl_inr": 162.5,
       "total_fees_inr": 686.0,
       "peak_equity": 100240.0,
       "max_drawdown_pct": 0.61,
@@ -86,14 +86,14 @@
       "remaining_lots": 1,
       "entry_price": -0.24,
       "entry_spot": 98.5675,
-      "live_price": -0.1075,
-      "live_spot": 98.945,
+      "live_price": -0.0775,
+      "live_spot": 98.85,
       "initial_sl": -0.409,
       "sl_price": -0.24,
       "t1_price": -0.132,
       "t2_price": -0.048,
       "margin_locked_inr": 260.0,
-      "unrealized_pnl_inr": 132.5,
+      "unrealized_pnl_inr": 162.5,
       "legs": [
         {
           "side": "SELL",
@@ -2292,10 +2292,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-06 22:17 IST",
-      "equity": 400000.0
-    },
-    {
       "time_ist": "2026-12-06 22:22 IST",
       "equity": 400000.0
     },
@@ -3290,17 +3286,13 @@
     {
       "time_ist": "2026-12-21 17:55 IST",
       "equity": 380750.5
+    },
+    {
+      "time_ist": "2026-12-22 09:16 IST",
+      "equity": 380780.5
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-17 14:18 IST",
-      "message": "[SCALP_15M] OPENED USDINR LONG x14 @ 92.2375 | SL 92.1700 | T1 92.3375 | T2 92.3850 (15m Momentum EMA20 Pullback (RSI 57.6))"
-    },
-    {
-      "time_ist": "2026-12-17 14:18 IST",
-      "message": "[INTRADAY_ORB] OPENED EURINR LONG x10 @ 98.6975 | SL 98.6050 | T1 98.8350 | T2 98.9300 (ORB Breakout > 98.6846 + 1H EMA20)"
-    },
     {
       "time_ist": "2026-12-17 14:18 IST",
       "message": "[SCALP_15M] OPENED GBPINR LONG x5 @ 117.8950 | SL 117.7750 | T1 118.0750 | T2 118.1600 (15m Momentum EMA20 Pullback (RSI 62.9))"
@@ -3691,6 +3683,14 @@
     },
     {
       "time_ist": "2026-12-21 17:55 IST",
+      "message": "2-WEEK CAMPAIGN COMPLETED: No new entries opened."
+    },
+    {
+      "time_ist": "2026-12-22 09:16 IST",
+      "message": "OFFLINE CATCH-UP: Replayed 28 missed 15m bars cleanly."
+    },
+    {
+      "time_ist": "2026-12-22 09:16 IST",
       "message": "2-WEEK CAMPAIGN COMPLETED: No new entries opened."
     }
   ]
