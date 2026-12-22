@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-22 09:16 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.287 (-0.31%) | Brent +2.48% | IndiaVIX 13.51`
+- **Updated:** `2026-12-22 10:18 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.228 (-0.37%) | Brent +2.67% | IndiaVIX 13.50`
 - **Combined Portfolio:** `₹4,00,000.00` → **`₹380,780.50`** (🔴 **Net P&L:** `-₹19,219.50` / `-4.80%` | **Fees Paid:** `₹12,182.00`)
 
 ## Live Green/Red P&L Ticker
@@ -49,6 +49,8 @@
 | **SCALP_15M** | EURINR FUT LONG x4 | 99.2425 → 99.1225 | STOP_LOSS | ₹32.00 | 🔴 **-₹512.00** | 2026-12-18 12:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-22 10:18 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
+- **[2026-12-22 10:18 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
 - **[2026-12-22 09:16 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
 - **[2026-12-22 09:16 IST]** OFFLINE CATCH-UP: Replayed 28 missed 15m bars cleanly.
 - **[2026-12-21 17:55 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
@@ -62,5 +64,3 @@
 - **[2026-12-21 12:49 IST]** OFFLINE CATCH-UP: Replayed 7 missed 15m bars cleanly.
 - **[2026-12-21 11:27 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
 - **[2026-12-21 11:27 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
-- **[2026-12-21 11:00 IST]** [OPTIONS] CLOSED EURINR IRON_CONDOR x1 (TARGET_1_PARTIAL) | -0.2400 -> -0.1300 | Net: ₹+68.00
-- **[2026-12-21 10:26 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
