@@ -8,12 +8,12 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-23 13:34 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.275 (-0.01%) | Brent -0.44% | IndiaVIX 13.18`
-- **Combined Portfolio:** `₹4,00,000.00` → **`₹380,800.50`** (🔴 **Net P&L:** `-₹19,199.50` / `-4.80%` | **Fees Paid:** `₹12,182.00`)
+- **Updated:** `2026-12-23 14:39 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.261 (-0.03%) | Brent -1.04% | IndiaVIX 13.13`
+- **Combined Portfolio:** `₹4,00,000.00` → **`₹380,773.50`** (🔴 **Net P&L:** `-₹19,226.50` / `-4.81%` | **Fees Paid:** `₹12,224.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- TOTAL   | ₹380,800.50 | Net P&L: -₹19,199.50 (-4.80%) | Cash: ₹380,358.00 | Margin: ₹260.00
+- TOTAL   | ₹380,773.50 | Net P&L: -₹19,226.50 (-4.81%) | Cash: ₹380,773.50 | Margin: ₹0.00
 ```
 
 ## 4 Strategy Accounts (₹1,00,000 Each)
@@ -22,16 +22,17 @@
 | **INTRADAY_ORB** | ₹1,00,000.00 | ₹91,127.50 | 🔴 **-₹8,872.50** (-8.87%) | ₹91,127.50 | ₹0.00 | 20W / 30L | 9.22% |
 | **SCALP_15M** | ₹1,00,000.00 | ₹93,687.00 | 🔴 **-₹6,313.00** (-6.31%) | ₹93,687.00 | ₹0.00 | 37W / 43L | 10.18% |
 | **SWING_1H_1D** | ₹1,00,000.00 | ₹96,062.00 | 🔴 **-₹3,938.00** (-3.94%) | ₹96,062.00 | ₹0.00 | 26W / 31L | 6.79% |
-| **OPTIONS** | ₹1,00,000.00 | ₹99,924.00 | 🔴 **-₹76.00** (-0.08%) | ₹99,481.50 | ₹260.00 | 6W / 3L | 0.61% |
+| **OPTIONS** | ₹1,00,000.00 | ₹99,897.00 | 🔴 **-₹103.00** (-0.10%) | ₹99,897.00 | ₹0.00 | 7W / 3L | 0.61% |
 
-## Active Open Positions (1)
+## Active Open Positions (0)
 | Account | Pair & Side | Lots & Margin | Entry | Live | SL / T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
-| **OPTIONS** | EURINR IRON_CONDOR IRON_CONDOR | x1 (₹260.00) | -0.2400 | -0.0575 | SL `-0.2400` / T1 `-0.1320` / T2 `-0.0480` | 🟢 **+₹182.50** |
+| *None* | - | - | - | - | - | Capital protected in cash |
 
 ## Recent Closed Trades (120)
 | Account | Pair & Side | Entry → Exit | Reason | Fees | Net P&L | Closed At |
 | :--- | :--- | ---: | :--- | ---: | ---: | :--- |
+| **OPTIONS** | EURINR IRON_CONDOR IRON_CONDOR x1 | -0.2400 → -0.0425 | TARGET_2 | ₹42.00 | 🟢 **+₹155.50** | 2026-12-23 13:45 IST |
 | **SWING_1H_1D** | EURINR FUT SHORT x2 | 98.5550 → 98.7975 | STOP_LOSS | ₹28.00 | 🔴 **-₹513.00** | 2026-12-21 14:30 IST |
 | **OPTIONS** | EURINR IRON_CONDOR IRON_CONDOR x1 | -0.2400 → -0.1300 | TARGET_1_PARTIAL | ₹42.00 | 🟢 **+₹68.00** | 2026-12-21 11:00 IST |
 | **SWING_1H_1D** | USDINR FUT SHORT x5 | 92.2750 → 92.3825 | STOP_LOSS | ₹34.00 | 🔴 **-₹571.50** | 2026-12-21 09:30 IST |
@@ -46,9 +47,11 @@
 | **SCALP_15M** | JPYINR FUT LONG x9 | 57.3150 → 57.2550 | STOP_LOSS | ₹42.00 | 🔴 **-₹582.00** | 2026-12-18 13:30 IST |
 | **SWING_1H_1D** | USDINR FUT LONG x4 | 92.3625 → 92.2225 | STOP_LOSS | ₹32.00 | 🔴 **-₹592.00** | 2026-12-18 12:30 IST |
 | **INTRADAY_ORB** | USDINR FUT LONG x5 | 92.3625 → 92.2575 | STOP_LOSS | ₹34.00 | 🔴 **-₹559.00** | 2026-12-18 12:30 IST |
-| **SCALP_15M** | EURINR FUT LONG x4 | 99.2425 → 99.1225 | STOP_LOSS | ₹32.00 | 🔴 **-₹512.00** | 2026-12-18 12:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-23 14:39 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
+- **[2026-12-23 14:39 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
+- **[2026-12-23 13:45 IST]** [OPTIONS] CLOSED EURINR IRON_CONDOR x1 (TARGET_2) | -0.2400 -> -0.0425 | Net: ₹+155.50
 - **[2026-12-23 13:34 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
 - **[2026-12-23 13:34 IST]** OFFLINE CATCH-UP: Replayed 6 missed 15m bars cleanly.
 - **[2026-12-23 12:26 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
@@ -61,6 +64,3 @@
 - **[2026-12-23 09:17 IST]** OFFLINE CATCH-UP: Replayed 28 missed 15m bars cleanly.
 - **[2026-12-22 17:30 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
 - **[2026-12-22 16:33 IST]** OFFLINE CATCH-UP: Replayed 3 missed 15m bars cleanly.
-- **[2026-12-22 15:38 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
-- **[2026-12-22 15:38 IST]** OFFLINE CATCH-UP: Replayed 5 missed 15m bars cleanly.
-- **[2026-12-22 14:39 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
