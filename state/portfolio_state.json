@@ -5,8 +5,8 @@
   "duration_days": 14,
   "day_number": 14,
   "campaign_completed": true,
-  "last_updated_ist": "2026-12-24 12:27 IST",
-  "last_updated_ts": 1798095427,
+  "last_updated_ist": "2026-12-24 13:35 IST",
+  "last_updated_ts": 1798099515,
   "starting_capital": 400000.0,
   "equity": 380773.5,
   "cash_inr": 380773.5,
@@ -18,9 +18,9 @@
   "max_drawdown_pct": 6.5,
   "wins": 90,
   "losses": 107,
-  "macro_regime": "SHOCK | DXY 106.253 (-0.04%) | Brent -2.57% | IndiaVIX 13.24",
+  "macro_regime": "SHOCK | DXY 106.26 (-0.03%) | Brent -2.51% | IndiaVIX 13.22",
   "shock_mode": true,
-  "india_vix": 13.245,
+  "india_vix": 13.225,
   "accounts": {
     "INTRADAY_ORB": {
       "starting_capital": 100000.0,
@@ -2240,10 +2240,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-06 23:53 IST",
-      "equity": 400000.0
-    },
-    {
       "time_ist": "2026-12-06 23:58 IST",
       "equity": 400000.0
     },
@@ -3238,6 +3234,10 @@
     {
       "time_ist": "2026-12-24 12:27 IST",
       "equity": 380773.5
+    },
+    {
+      "time_ist": "2026-12-24 13:35 IST",
+      "equity": 380773.5
     }
   ],
   "decision_logs": [
@@ -3638,7 +3638,7 @@
       "message": "OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly."
     },
     {
-      "time_ist": "2026-12-24 12:27 IST",
+      "time_ist": "2026-12-24 13:35 IST",
       "message": "2-WEEK CAMPAIGN COMPLETED: No new entries opened."
     }
   ]
