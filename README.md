@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-30 14:40 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.901 (+0.50%) | Brent -4.88% | IndiaVIX 13.48`
+- **Updated:** `2026-12-30 15:37 IST` | **Campaign:** `2026-12-06 → 2026-12-19` | **Macro:** `SHOCK | DXY 106.907 (+0.51%) | Brent -6.04% | IndiaVIX 13.35`
 - **Combined Portfolio:** `₹4,00,000.00` → **`₹380,773.50`** (🔴 **Net P&L:** `-₹19,226.50` / `-4.81%` | **Fees Paid:** `₹12,224.00`)
 
 ## Live Green/Red P&L Ticker
@@ -49,7 +49,7 @@
 | **INTRADAY_ORB** | USDINR FUT LONG x5 | 92.3625 → 92.2575 | STOP_LOSS | ₹34.00 | 🔴 **-₹559.00** | 2026-12-18 12:30 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-30 14:40 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
+- **[2026-12-30 15:37 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
 - **[2026-12-23 14:39 IST]** OFFLINE CATCH-UP: Replayed 1 missed 15m bars cleanly.
 - **[2026-12-23 13:45 IST]** [OPTIONS] CLOSED EURINR IRON_CONDOR x1 (TARGET_2) | -0.2400 -> -0.0425 | Net: ₹+155.50
 - **[2026-12-23 13:34 IST]** 2-WEEK CAMPAIGN COMPLETED: No new entries opened.
